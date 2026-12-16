@@ -1,0 +1,1 @@
+Prototype statique. Envoyez les 4 fichiers (index.html, data.js, app.js, style.css) a la racine de votre hebergement. Ouvrez index.html. Donnees de demonstration non validees par un veterinaire.

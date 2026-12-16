@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acupuncture équine MTC</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">針</div><div><h1>Acupuncture équine · MTC</h1><p>Lot locomoteur · données à valider par un vétérinaire acupuncteur</p></div></header>
+<nav><button data-t="diag" class="on">Diagnostic</button><button data-t="pts">Points</button><button data-t="map">Carte</button></nav>
+<main>
+<section id="diag">
+<div class="card"><h2>1. Quel est le problème ?</h2>
+<form id="f1"><div class="row"><input id="q" placeholder="Ex : fourbure, épaule, coude, œil qui coule…" autocomplete="off"><button type="submit" class="btn">Rechercher</button></div></form>
+<div id="symlist"></div></div>
+<div class="card" id="signs" hidden><h2>2. Signes observés</h2><p class="n" id="symname"></p><div id="signbox"></div>
+<button class="btn" id="validate">Valider et voir le diagnostic</button></div>
+<div id="res" hidden><h2>3. Syndromes MTC probables</h2><div id="synres"></div></div>
+</section>
+<section id="pts" hidden><div class="card"><input id="pq" placeholder="Chercher un point : GI15, Jiang Jing, épaule, coude…"></div><div id="plist"></div></section>
+<section id="map" hidden><div class="card"><h2>Carte schématique</h2><p class="n">Points placés par grande région. Touchez un point pour sa fiche.</p><div id="mapbox"></div></div></section>
+</main><div id="modal" hidden></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>
