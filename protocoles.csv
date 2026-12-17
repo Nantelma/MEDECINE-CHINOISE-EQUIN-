@@ -1,0 +1,24 @@
+﻿id;titre;points;source_et_statut
+epaule|BI;Points locaux de l'épaule;BoJian TR15 FeiPan GI15 GI14;Points locaux de l'épaule indiqués pour le rhumatisme du membre thoracique (thèse vétérinaire, analgésie locomotrice).
+epaule|STASE;Épaule : entorse, douleur;GI14 GI15 FeiPan XiongTang;"Entorse de l'épaule : Jian Yu et Jian Zhen cités ; Xiong Tang pour luxation (thèse analgésie locomotrice)."
+epaule|WEI;Atrophie et paralysie suprascapulaire;BoJian TR15 GongZi;Paralysie du nerf suprascapulaire et atrophie : Bo Jian, Fei Men, Gong Zi (thèse analgésie locomotrice).
+epaule|VIDE;Boiterie chronique de l'épaule;GongZi GI15 V18 V23;Gong Zi : boiterie chronique de l'épaule. Points Shu du Foie et du Rein en soutien (hypothèse à valider).
+coude|BI;Coude : rhumatisme, arthrose;TR10 ZhouShu XiongTang;Yan Chou, Zhou Shu, Xiong Tang cités pour coude (thèse analgésie locomotrice).
+coude|STASE;Coude : entorse, gonflement;TR10 ZhouShu;Yan Chou : douleur, gonflement et entorse du coude (thèse analgésie locomotrice).
+coude|VIDE;Coude : arthrose chronique;ZhouShu XiongTang V18 V23;Arthrose du coude : Zhou Shu et Xiong Tang cités. Points Shu en soutien (à valider).
+carpe|BI;Carpe : rhumatisme, arthrose;TR9 TR4;Cheng Zhong et Xi Yan cités pour arthrose du carpe (thèse analgésie locomotrice).
+carpe|STASE;Carpe : tendinite, gonflement;TR9 TR4 MC8;Tendinites et ténosynovite du carpe (thèse analgésie locomotrice).
+carpe|VIDE;Carpe : arthrose chronique;TR9 TR4 V18;À valider par un vétérinaire acupuncteur.
+tendon|STASE;Tendinite des fléchisseurs;MC8 MC9 TR9 E29;"Ban Jing : tendinite des fléchisseurs ; Qian Jiu : tendinites ; E29 disperse la stase de sang (thèses locomoteur et fourbure)."
+tendon|BI;Ténosynovite chronique;MC8 MC9 TR9;À valider.
+hanche|BI;Hanche : rhumatisme, arthrose;V48 E31 JiaoDang;Ba Shan, Da Kua, Jiao Dang cités pour arthrose de la hanche (thèse analgésie locomotrice).
+hanche|STASE;Hanche : entorse, myosite;JiaoDang E31 V48;Jiao Dang : entorse et gonflement de la hanche.
+hanche|WEI;Paralysie du membre pelvien;V48 E31;Ba Shan et Da Kua : paralysie du membre pelvien.
+hanche|VIDE;Hanche : arthrose chronique;V48 E31 V23 V18;Points Shu en soutien : à valider.
+jarret|STASE;Jarret traumatique;VB34 V18 V23;"Pour un jarret traumatique, les méridiens Vésicule et Foie sont généralement impliqués, et parfois Rein, Vessie et Rate ; points Ting et Shu du dos importants (thèse locomoteur). Détail à compléter."
+fourbure|FA;Fourbure aiguë : points locaux + antalgique;P11 TR9 MC9 TianPing MingTang TR1 VB34;"Points locaux de la fourbure aiguë (thèse analgésie locomotrice) ; VB34 point antalgique par excellence (thèse fourbure)."
+fourbure|FC;Fourbure chronique;V18 VB34 F13 VB24 TR1 MC9;"Shu du Foie pour l'appareil locomoteur ; Mu de la VB et de la Rate pour détecter la douleur musculaire ; points locaux du pied (thèse fourbure)."
+oeil|VC;GB-20, BL-18, BL-12, Da-feng-men, GB-41, LI-4;VB20 V18 V12 Da-feng-men VB41 GI4;Ensemble de points tête/vent utilisé dans un cas de head-shaking avec chaleur et vent (cas clinique publié).
+oeil|HC;BL-18, GB-37, LIV-3, ST-36;V18 VB37 F3 E36;Points visuels et de drainage. Exemple pédagogique à valider.
+oeil|FOIE;LIV-3, GB-41, BL-18, BL-23;F3 VB41 V18 V23;Apaiser le Foie, soutenir les yeux. Exemple pédagogique à valider.
+oeil|POUM;LI-4, BL-12, GB-20;GI4 V12 VB20;Exemple pédagogique à valider.

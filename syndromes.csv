@@ -1,0 +1,32 @@
+﻿id;nom;categorie;principe;signes_decrits
+VC;Vent-Chaleur;Extérieur / Chaleur;Disperser le Vent et la Chaleur;"Schéma de l'invasion de Vent-Chaleur : fièvre, gorge douloureuse, toux, jetage, soif ; pour la peau : démangeaisons, lésions de la face, du cou, du dessus du corps."
+HC;Humidité-Chaleur;Intérieur / Chaleur / Plénitude;Drainer l'Humidité, clarifier la Chaleur;Peau : humide, malodorante, lésions des zones déclives (ventre, pieds). Otite : schéma décrit chez le chien.
+FOIE;Chaleur du Foie / stagnation de Qi du Foie;Intérieur / Chaleur / Plénitude;Apaiser le Foie, clarifier la Chaleur;
+POUM;Chaleur du Poumon;Intérieur / Chaleur / Plénitude;Clarifier la Chaleur du Poumon;
+FA;Fourbure aiguë : Chaleur et stase;Chaleur / Plénitude / Aigu;Clarifier la Chaleur, mobiliser le Sang, soulager la douleur du pied;
+FC;Fourbure chronique;Chronique / mixte;Stimuler la circulation locale, soutenir le Foie;
+BI;Bi (obstruction rhumatismale) Vent-Froid-Humidité;Extérieur-intérieur / Froid-Humidité / Plénitude;Disperser le Vent, chasser le Froid et l'Humidité, libérer les articulations;
+STASE;Stase de Qi et de Sang (trauma, tendon);Plénitude / Aigu ou subaigu;Activer le sang, disperser la stase, détendre les tendons;Syndrome du pied et du talon : Stagnation locale de Qi et de Sang (cas de douleur du talon et de maladie naviculaire).
+WEI;Atrophie / paralysie (Wei) : Qi et Sang insuffisants;Vide / Chronique;Tonifier le Qi et le Sang, nourrir muscles et tendons;
+VIDE;Vide du Foie et du Rein (arthrose chronique);Vide / Chronique;Tonifier le Foie et le Rein, nourrir tendons et os;
+VF;Vent-Froid (invasion);Extérieur / Froid;Disperser le Vent et le Froid;Invasion de Vent-Froid : un des deux schémas décrits par Schoen (1994) pour l'obstruction récurrente des voies respiratoires.
+GLCH;Glaires-Chaleur accumulées dans le Poumon;Intérieur / Chaleur / Plénitude;Dissoudre les Glaires, clarifier la Chaleur;Toux forte, respiration rapide, jetage jaune épais, gorge douloureuse, selles sèches, urine peu abondante, soif, gencives rouges.
+QIP;Vide de Qi du Poumon;Intérieur / Vide;Tonifier le Qi du Poumon;Souffle chronique, ligne de soufflerie, jetage clair chronique, sueurs spontanées, asthme faible aggravé par le mouvement, fatigue, voix faible, langue pâle et humide.
+YINP;Vide de Yin du Poumon;Intérieur / Vide;Nourrir le Yin du Poumon;Un des quatre schémas respiratoires courants (allergie-chaleur, Vide de Yin du Poumon, Vide de Qi du Poumon, Vide de Qi Poumon/Rein).
+QIPR;Vide de Qi du Poumon et du Rein;Intérieur / Vide;Tonifier le Qi du Poumon et du Rein;"Vide de Qi du Poumon associé à un Vide de Qi du Rein ; schéma respiratoire courant."
+QIRATE;Vide de Qi de la Rate (avec stagnation d'Humidité ou d'aliments);Intérieur / Vide;Tonifier le Qi de la Rate, drainer l'Humidité;Appétit variable, muscles abdominaux faibles, fatigue, digestion lente, coliques après les repas, diarrhée chronique avec grains non digérés, perte de poids, intolérance à l'effort.
+STAGE;Stagnation du Qi de l'Estomac;Intérieur / Plénitude;Faire circuler le Qi de l'Estomac;Coliques sub-aiguës avec ballonnement, plénitude abdominale, gaz, anorexie, pouls tendu.
+CHALE;Chaleur-Plénitude digestive;Intérieur / Chaleur / Plénitude;Purger la Chaleur;Colique d'apparition aiguë, oreilles et nez chauds, recherche de fraîcheur, soif, haleine fétide, palais gonflé, langue rouge et sèche, pouls rapide.
+YANGR;Vide de Yang du Rein;Intérieur / Vide / Froid;Tonifier le Yang du Rein;Parmi les 4 schémas courants de la diarrhée équine.
+YINR;Vide de Yin du Rein;Intérieur / Vide;Nourrir le Yin du Rein;"Dos sensible à la palpation thoraco-lombaire (Stagnation locale de Qi et de Sang associée) ; troubles de la reproduction (anœstrus, cycles irréguliers, échecs de gestation)."
+QSR;Vide de Qi et de Sang du Rein;Intérieur / Vide;Tonifier le Qi et le Sang;Un des 6 schémas de l'infertilité acquise de la jument.
+GLHUM;Glaires et Humidité en excès;Intérieur / Plénitude;Dissoudre les Glaires, drainer l'Humidité;Un des 6 schémas de l'infertilité acquise de la jument.
+YINC;Vide de Yin du Cœur;Intérieur / Vide;Nourrir le Yin du Cœur, calmer le Shen;Agitation, jeune cheval craintif, difficulté de concentration, langue rouge et sèche, pouls tendu.
+SANGC;Vide de Sang du Cœur;Intérieur / Vide;Nourrir le Sang du Cœur, ancrer le Shen;Anxiété, sommeil agité, sursauts faciles, hypersensibilité aux bruits.
+QIC;Vide de Qi du Cœur;Intérieur / Vide;Tonifier le Qi du Cœur;Un des 6 schémas du trouble du Shen équin.
+GLFEU;Glaires-Feu montant (troubles du Shen);Intérieur / Plénitude;Clarifier le Feu, dissoudre les Glaires;Un des 6 schémas du trouble du Shen équin (Glaires-Feu montant ou Glaires obscurcissant l'esprit).
+BSANG;Vide de Sang (peau sèche, vent interne);Intérieur / Vide;Nourrir le Sang, calmer le Vent;Peau sèche avec pellicules, plaques épaissies, pas de préférence de température.
+CHSANG;Chaleur du Sang / Chaleur-Toxine;Intérieur / Chaleur;Rafraîchir le Sang, détoxifier;Un des schémas de la peau : Chaleur du Sang ou Chaleur-Toxine.
+CHEST;Chaleur de l'Estomac avec stagnation du Qi du Foie;Intérieur / Chaleur / Plénitude;Apaiser le Foie, clarifier la Chaleur de l'Estomac;"Schéma décrit pour la mammite chez la vache et chez la femme ; extrapolé au cheval, à valider."
+QSANG;Vide de Qi et de Sang;Intérieur / Vide;Tonifier le Qi et le Sang;Mammite chronique : schéma décrit chez la vache (déficience de Qi et de Sang).
+YANGRATE;Vide de Yang de la Rate (œdème);Intérieur / Vide / Froid;Réchauffer le Yang de la Rate, drainer l'Eau;"Œdème de type Yin prenant le godet, bas du corps, mauvais appétit, diarrhée, fatigue ; source non équine (médecine humaine)."

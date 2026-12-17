@@ -1,0 +1,26 @@
+﻿id;signe;type
+s1;Écoulement jaune;couleur
+s2;Écoulement collant, épais;consistance
+s3;Écoulement clair, aqueux;consistance
+s4;Chaleur locale / œil rouge;température
+s5;Début aigu, brutal;évolution
+s6;Chronique, récidivant;évolution
+s7;Cheval nerveux, irritable;comportement
+s8;Écoulement abondant et dur;consistance
+s9;Toux ou jetage associé;signes associés
+s10;Sabot chaud;température
+s11;Pouls digité bondissant;pouls
+s12;Posture antalgique, reculé sur les talons;comportement
+s13;Amélioration à la marche lente / au froid;modulation
+s14;Anneaux de croissance déformés / sabot déformé;chronique
+s20;Gonflement, chaleur locale de l'articulation;température
+s21;Douleur aiguë, spontanée, localisée;douleur
+s22;Aggravé par le froid ou l'humidité;modulation
+s23;Amélioré par la chaleur, l'échauffement;modulation
+s24;Raideur au démarrage, s'améliore au pas;modulation
+s25;Atrophie musculaire;signes associés
+s26;Perte de force, membre qui traîne;signes associés
+s27;Traumatisme récent (choc, entorse, effort);évolution
+s28;Évolution lente, âge avancé;évolution
+s29;Douleur fixe, ponctuelle, à la pression;douleur
+s30;Douleur migrante, variable;douleur
